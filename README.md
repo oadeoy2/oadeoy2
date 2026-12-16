@@ -1,6 +1,6 @@
 # Tomi Ade
 
-### Cloud Engineer | AWS · Azure · Terraform · Networking · Security · Automation
+### Cloud Engineer | AWS · Azure · Terraform · Networking · Security · Automation · Observability
 
 I design, deploy, and operate secure cloud infrastructure with a focus on networking, identity, infrastructure as code, delivery automation, reliability, and operational visibility.
 
