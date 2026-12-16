@@ -1,19 +1,22 @@
-# Omotola Adeoye
+# Tomi Ade
 
-### Cloud Engineer | AWS · Azure · Kubernetes · Terraform · Observability
+### Cloud Engineer | AWS · Azure · Terraform · Networking · Security · Automation
 
-I design and operate secure, reliable cloud platforms with infrastructure as code, Kubernetes, delivery automation, workload identity, and measurable operational controls.
+I design, deploy, and operate secure cloud infrastructure with a focus on networking, identity, infrastructure as code, delivery automation, reliability, and operational visibility.
+
+> **Professional name:** Tomi Ade · **Full name:** Omotola Adeoye
 
 ---
 
 ## Engineering Focus
 
-- Architect AWS and Azure platforms with provider-specific identity, networking, Kubernetes, registry, and operational integrations.
-- Build reusable Terraform and Helm delivery patterns with review, approval, drift, and recovery controls.
-- Implement GitHub Actions delivery systems using short-lived OIDC federation instead of stored cloud credentials.
-- Engineer Kubernetes workload controls including health probes, resource governance, autoscaling, disruption budgets, and network policy.
-- Establish observability and reliability practices across metrics, logs, traces, SLOs, alerting, incident response, and recovery.
-- Apply security controls throughout delivery with secret detection, vulnerability scanning, infrastructure policy checks, and least-privilege access.
+- Architect AWS and Azure network foundations using VPCs, VNets, public and private subnets, routing, load balancing, DNS, private connectivity, and controlled ingress and egress.
+- Implement infrastructure security through IAM and Entra ID, RBAC, security groups and NSGs, workload identity, encryption, secrets management, policy controls, and least-privilege access.
+- Build reusable Terraform deployment patterns with remote state, environment separation, review gates, drift controls, and recovery procedures.
+- Engineer CI/CD systems with GitHub Actions, short-lived OIDC federation, protected environments, security scanning, and controlled infrastructure promotion.
+- Design resilient cloud services with multi-zone architecture, health checks, autoscaling, backup and recovery controls, operational runbooks, and cost boundaries.
+- Operate containerized workloads with Kubernetes, EKS, AKS, Helm, health probes, resource governance, autoscaling, disruption budgets, and network policy.
+- Establish infrastructure and application visibility across metrics, logs, traces, SLOs, alerting, incident response, and recovery.
 
 ---
 
@@ -21,19 +24,23 @@ I design and operate secure, reliable cloud platforms with infrastructure as cod
 
 | System | Engineering scope | Stack |
 | --- | --- | --- |
-| [Multi-Cloud Application Platform](https://github.com/oadeoy2/multi-cloud-flask) | Shared application and Kubernetes operating contract with independent AWS and Azure infrastructure, identity, delivery, and approval boundaries | AWS · Azure · Terraform · EKS · AKS · Helm · GitHub Actions · OIDC |
-| [Azure Secure Sales Intelligence Platform](https://github.com/oadeoy2/azure-secure-sales-intelligence) | Governed ingestion, data-quality controls, analytics, security operations, observability, and evidence-grounded reporting managed as one Azure platform | Azure · Terraform · Event Hubs · ADF · ADLS · Synapse · Azure SQL · Sentinel |
+| [Multi-Cloud Application Platform](https://github.com/oadeoy2/multi-cloud-flask) | Independent AWS and Azure infrastructure paths with provider-specific networking, identity, registries, delivery workflows, approval boundaries, and Kubernetes integration | Terraform · AWS · Azure · VPC/VNet · IAM/Entra ID · EKS/AKS · GitHub Actions |
+| [Azure Secure Sales Intelligence Platform](https://github.com/oadeoy2/azure-secure-sales-intelligence) | Governed Azure infrastructure combining network isolation, identity, policy, secure data services, security operations, observability, and controlled delivery | Azure · Terraform · Entra ID · Private Endpoints · Azure Policy · Sentinel · Azure Monitor |
 | [Cloud Resource Health Monitor](https://github.com/oadeoy2/cloud-resource-health-monitor) | Cloud infrastructure health, operational visibility, automated checks, and reliability-focused monitoring | Cloud automation · Monitoring · Python · Infrastructure operations |
 
 ---
 
 ## Technology Stack
 
-**Cloud Platforms:** AWS (EKS, ECR, VPC, IAM, Route 53, CloudWatch) · Azure (AKS, ACR, VNet, Entra ID, Azure Monitor, Log Analytics, Microsoft Sentinel)
+**Cloud Infrastructure:** AWS (VPC, EC2, EKS, ECR, IAM, Route 53, RDS, CloudWatch) · Azure (VNet, AKS, ACR, Entra ID, Azure SQL, Key Vault, Azure Monitor, Log Analytics)
 
-**Infrastructure & Delivery:** Terraform · Helm · GitHub Actions · OIDC federation · Git · Infrastructure policy checks
+**Networking & Security:** Public and private subnets · Routing · Load balancing · DNS · Private connectivity · Security groups · NSGs · IAM · RBAC · OIDC federation · Encryption · Secrets management · Azure Policy · Microsoft Sentinel
 
-**Kubernetes & Reliability:** Kubernetes · Health probes · HPA · PDB · NetworkPolicy · Progressive delivery · Rollback · SLOs
+**Infrastructure & Delivery:** Terraform · Remote state · Reusable modules · Environment promotion · GitHub Actions · Protected environments · Checkov · Gitleaks · Trivy · Git
+
+**Cloud Operations & Reliability:** Multi-zone design · Health checks · Autoscaling · Backup and recovery · SLOs · Alerting · Incident response · Runbooks · Cost controls
+
+**Containers & Kubernetes:** Docker · Kubernetes · Amazon EKS · Azure AKS · Helm · HPA · PDB · NetworkPolicy
 
 **Observability:** Prometheus · Grafana · OpenTelemetry · Loki · Tempo · CloudWatch · Azure Monitor
 
@@ -43,4 +50,4 @@ I design and operate secure, reliable cloud platforms with infrastructure as cod
 
 ## Engineering Approach
 
-I treat infrastructure delivery, security, observability, and recovery as parts of the same platform lifecycle. Repository documentation distinguishes implemented code, validated behavior, planned capabilities, and sanitized operational records without overstating completion.
+I treat networking, security, infrastructure delivery, reliability, and operational visibility as parts of the same cloud lifecycle. Repository documentation distinguishes implemented code, validated behavior, planned capabilities, and sanitized operational records without overstating completion.
