@@ -1,6 +1,6 @@
 # Omotola Adeoye
 
-### Cloud Platform Engineer | AWS · Azure · Kubernetes · Terraform · Observability
+### Cloud Engineer | AWS · Azure · Kubernetes · Terraform · Observability
 
 I design and operate secure, reliable cloud platforms with infrastructure as code, Kubernetes, delivery automation, workload identity, and measurable operational controls.
 
